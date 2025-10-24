@@ -1,0 +1,31 @@
+<xml xmlns="https://developers.google.com/blockly/xml"><variables><variable id="9/k]DE%X]b2A_{3v*-wi">Количествопуль</variable><variable id="p_se*INNTd+N0)5S|#`h">пуля</variable><variable id="Z./1]7)M$Gybc)*@U,+Y">ячейкаиграка</variable></variables><block type="pxt-on-start" id="om,C7)y?H,Ge!h_rz!2C" x="0" y="0"><statement name="HANDLER"><block type="variables_set" id="DsZB/AmhLsfT|^{w78$G"><field name="VAR" id="p_se*INNTd+N0)5S|#`h">пуля</field><value name="VALUE"><shadow type="math_number" id=";PRFo;6H$Kvwe:#$6@ge"><field name="NUM">0</field></shadow><block type="device_random" id="#QML_(X8PJodI#a_jMM;"><value name="min"><shadow type="math_number" id="x/78_[]4In(2Ks7J$7U5"><field name="NUM">1</field></shadow></value><value name="limit"><shadow type="math_number" id="P4@pUM{rXAiqgPsFuNg^"><field name="NUM">6</field></shadow></value></block></value><next><block type="variables_set" id="uorrZMq4V@=x,q[(nG29"><field name="VAR" id="Z./1]7)M$Gybc)*@U,+Y">ячейкаиграка</field><value name="VALUE"><shadow type="math_number" id="s}GK{KWm22n(o}u3s:k#"><field name="NUM">1</field></shadow></value><next><block type="device_show_leds" id=")`GS~8)|Vwa{?$wekO3m"><field name="LEDS">`
+        # # # # # 
+        # # # # # 
+        # . # . . 
+        # # . . . 
+        # # . . .
+        `</field></block></next></block></next></block></statement></block><block type="device_forever" id="}igRyZa7vXkNrZwX.iuz" x="672" y="-23"></block><block type="device_gesture_event" id="C8Q]t0|Jh-@C?M)Wrlio" x="-55" y="347"><field name="NAME">Gesture.Shake</field><statement name="HANDLER"><block type="variables_set" id="MgIMh@uFiu],_F+~_Qd7"><field name="VAR" id="Z./1]7)M$Gybc)*@U,+Y">ячейкаиграка</field><value name="VALUE"><shadow type="math_number" id="JHpR].T%:P5RAbm~tK}K"><field name="NUM">0</field></shadow><block type="device_random" id="!TrVR?9Bx`,`w*8ihIhm"><value name="min"><shadow type="math_number" id="jBXD2Hvu09!SMbJAvv;["><field name="NUM">1</field></shadow></value><value name="limit"><shadow type="math_number" id="nb9ShsJ/=or:`2uA{jV^"><field name="NUM">6</field></shadow></value></block></value></block></statement></block><block type="device_button_event" id="H%KEqe@Q2mS3LW9dvxSI" x="-66" y="490"><field name="NAME">Button.A</field><statement name="HANDLER"><block type="controls_if" id="Yop!MG#[Bmg-WQ*8S1)u"><mutation else="1"></mutation><value name="IF0"><shadow type="logic_boolean" id="B}Ainh%.sAxU8zQl,x~_"><field name="BOOL">TRUE</field></shadow><block type="logic_compare" id="Us2(igp|(X%LV2ied2-B"><field name="OP">EQ</field><value name="A"><shadow type="math_number" id="5Pn$(w?Fi[wXCB303sbA"><field name="NUM">0</field></shadow><block type="variables_get" id="[7V8qd9Cu~=4c,VY%:Rt"><field name="VAR" id="p_se*INNTd+N0)5S|#`h">пуля</field></block></value><value name="B"><shadow type="math_number" id="{qAkw0A_9PdA+;/29mMB"><field name="NUM">0</field></shadow><block type="variables_get" id="6e(s$DNuBuK!!|g2?zRK"><field name="VAR" id="Z./1]7)M$Gybc)*@U,+Y">ячейкаиграка</field></block></value></block></value><statement name="DO0"><block type="device_show_leds" id="=A=_U5=~n;B!oAyR!We$"><field name="LEDS">`
+        . . . . . 
+        . . . . . 
+        . . # . . 
+        . . . . . 
+        . . . . .
+        `</field><next><block type="device_show_leds" id="B~Ls,}jSWg8+QF?|F{~k"><field name="LEDS">`
+        . . . . . 
+        . # # # . 
+        . # # # . 
+        . # # # . 
+        . . . . .
+        `</field><next><block type="device_show_leds" id="u9lbv:K#V5BX*i3k=nm9"><field name="LEDS">`
+        # # # # # 
+        # # # # # 
+        # # # # # 
+        # # # # # 
+        # # # # #
+        `</field><next><block type="device_print_message" id="~?M1l*z^~gW3|q)$ZH+R"><value name="text"><shadow type="text" id="^y7K{1quP[3c,d;pdu6`"><field name="TEXT">You die!!!!My dear Frends</field></shadow></value><next><block type="device_show_leds" id="X[w/ke7.?-RH@G[6Epl["><field name="LEDS">`
+        # # # # # 
+        # # # # . 
+        # . # . . 
+        # # . . . 
+        # # . . .
+        `</field></block></next></block></next></block></next></block></next></block></statement><statement name="ELSE"><block type="device_print_message" id="m|a~~#:_5r]Mt4-FU,A#"><value name="text"><shadow type="text" id="SI^wiK~U2~[`YB-qQ#!7"><field name="TEXT">click</field></shadow></value></block></statement></block></statement></block><block type="device_pin_event" id="=F)X{9P)17V*S=c)J-XF" x="348" y="698"><field name="name">TouchPin.P0</field><statement name="HANDLER"><block type="variables_set" id="}l#QjIww+WWNG.e2F*|L"><field name="VAR" id="9/k]DE%X]b2A_{3v*-wi">Количествопуль</field><value name="VALUE"><shadow type="math_number" id="+]Y.et(@9#yc+XVFS`FV"><field name="NUM">0</field></shadow><block type="math_arithmetic" id="zv+Aze,uNM8p@C]p]Ung"><field name="OP">MINUS</field><value name="A"><shadow type="math_number" id="E/6gAClabH/Xy2E5:;x(" disabled-reasons="pxt_automatic_disabled"><field name="NUM">1</field></shadow><block type="variables_get" id=",vxl5fGOb_M|x45](}t:"><field name="VAR" id="p_se*INNTd+N0)5S|#`h">пуля</field></block></value><value name="B"><shadow type="math_number" id="yNk{Jp{l6gIkbP+I?c_u"><field name="NUM">6</field></shadow></value></block></value><next><block type="controls_if" id="^DNi7O]v9_Do,Sz{p]_)"><value name="IF0"><shadow type="logic_boolean" id="Ggx@K)z)}DwRXIQ)|mh+"><field name="BOOL">TRUE</field></shadow></value></block></next></block></statement></block><block type="device_pin_event" id="vtE|waPDDf_E8BtJh{pg" x="360" y="1012"><field name="name">TouchPin.P1</field><statement name="HANDLER"><block type="variables_set" id="qkuZh[KE_[Qvpn(nP63x"><field name="VAR" id="9/k]DE%X]b2A_{3v*-wi">Количествопуль</field><value name="VALUE"><shadow type="math_number" id=":2VQsZpxRi[.w48X!M9g"><field name="NUM">0</field></shadow></value><next><block type="controls_if" id="i;1AxzJoiSP8]IM)~gt7"><value name="IF0"><shadow type="logic_boolean" id="N[ri_y8o11WF[8Tf6iBx"><field name="BOOL">TRUE</field></shadow></value></block></next></block></statement></block></xml>
